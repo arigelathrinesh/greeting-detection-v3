@@ -1,0 +1,26 @@
+# ──────────────────────────────────────────────────────────────
+#  Runtime Configuration Overrides
+#  Uncomment and modify any section to override defaults.
+#  Only include the settings you want to change.
+# ──────────────────────────────────────────────────────────────
+
+# video:
+#   source: "0"                    # Webcam index, file path, or RTSP URL
+#   process_width: 1280
+#   target_fps: 25
+
+detection:
+  model_path: "models/staff_det_yolov8s_v1.pt"
+  confidence: 0.25
+
+# pose:
+#   min_detection_confidence: 0.35
+#   min_tracking_confidence: 0.35
+
+# greeting_tracker:
+#   smoothing_window: 4
+#   confirmation_ratio: 0.50
+#   cooldown_seconds: 5
+
+# logging:
+#   log_path: "output/greeting_events.jsonl"
