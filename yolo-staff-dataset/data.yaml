@@ -1,5 +1,5 @@
 train: images/train
-val: images/validation
+val: images/val
 test: images/test
 
 nc: 3

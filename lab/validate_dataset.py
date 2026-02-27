@@ -3,10 +3,6 @@ Dataset Validation Script
 =========================
 Draws YOLO bounding boxes on random samples from the dataset
 so you can visually verify that labels are correct.
-
-Usage:
-    python lab/validate_dataset.py --samples 10
-    python lab/validate_dataset.py --samples 5 --split validation
 """
 
 import argparse
@@ -86,7 +82,7 @@ def main():
     parser.add_argument("--samples", type=int, default=10,
                         help="Number of random samples to validate")
     parser.add_argument("--split", type=str, default="train",
-                        choices=["train", "validation", "test"],
+                        choices=["train", "val", "test"],
                         help="Which data split to sample from")
     parser.add_argument("--dataset", type=str, default="yolo-staff-dataset",
                         help="Path to dataset directory")
