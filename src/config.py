@@ -22,7 +22,7 @@ class VideoConfig:
 class DetectionConfig:
     """Custom YOLO staff detection settings."""
     model_path: str = "models/staff_det_yolov8s_v1.pt"
-    confidence: float = 0.25                # Minimum detection confidence
+    confidence: float = 0.40                # Minimum detection confidence
     staff_classes: list = field(default_factory=lambda: [
         "bpcl-staff", "hpcl-staff", "iocl-staff"
     ])
