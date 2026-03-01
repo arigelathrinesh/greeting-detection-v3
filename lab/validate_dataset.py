@@ -132,7 +132,7 @@ def main():
 
     for i, img_name in enumerate(sampled, 1):
         img_path = os.path.join(images_dir, img_name)
-        label_name = os.path.splitext(img_name)[0] + ".txt"
+        label_name = f"{os.path.splitext(img_name)[0]}.txt"
         label_path = os.path.join(labels_dir, label_name)
 
         # Read image
